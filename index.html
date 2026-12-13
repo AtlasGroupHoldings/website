@@ -76,6 +76,11 @@ textarea{resize:vertical}
 .full{grid-column:1/-1}
 form button{border:0;cursor:pointer}
 .note{margin:0;color:#9A9A9A;font-size:14px}
+.work{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.work img{flex:1 1 280px;max-width:420px;height:auto;border-radius:16px;border:1px solid var(--line)}
+.work .txt{flex:999 1 420px;min-width:0}
+.offer{border-left:6px solid var(--red)}
+.card p.price{font-size:40px;font-weight:800;margin-top:10px;color:var(--ink)}
 footer{border-top:1px solid #222;color:#9A9A9A;font-size:14px}
 footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
@@ -90,6 +95,8 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
   <nav aria-label="Main">
     <a href="#blitz">Services</a>
     <a href="/steps/">New steps</a>
+    <a href="#work">Our work</a>
+    <a href="#handyman">Handyman day</a>
     <a href="#how">How it works</a>
     <a href="#area">Service area</a>
     <a class="btn primary" href="#quote">Get a free quote</a>
@@ -142,6 +149,36 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
     <a class="btn primary" href="https://claude.ai/artifact/1khgsmL1syVcv5wH79wHK4">Get an instant ballpark</a>
   </div>
   <p style="margin:24px 0 0;color:#A8A8A8;font-size:15px">See our work on <a href="https://www.facebook.com/profile.php?id=61592922827773" style="color:var(--orange);font-weight:600">Facebook</a> and <a href="https://www.tiktok.com/@blitz_homeservices" style="color:var(--orange);font-weight:600">TikTok</a>.</p>
+</div></section>
+
+<section id="work"><div class="wrap work">
+  <img src="/blitz-new-steps.jpg" width="572" height="710" alt="New pressure-treated front steps with railings on both sides, built by Blitz Home Services" loading="lazy">
+  <div class="txt">
+    <p class="eyebrow">Recent work</p>
+    <h2 style="margin-top:10px">New steps, built for Buffalo winters.</h2>
+    <p style="margin:18px 0 0;color:var(--muted)">Old, soft or pulling-away steps torn out and replaced with new pressure-treated stairs and solid railings on both sides, usually done in a day. More jobs on our <a href="https://www.facebook.com/profile.php?id=61592922827773" style="color:var(--orange);font-weight:600">Facebook page</a>.</p>
+    <div class="ctas">
+      <a class="btn primary" href="https://g.page/r/CXBlV_sUAuVFEBM/review">Read or leave a Google review</a>
+      <a class="btn" href="/steps/">Step prices</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="handyman" class="band"><div class="wrap">
+  <div class="card offer" style="max-width:820px">
+    <p class="eyebrow">Winter handyman day</p>
+    <h2 style="margin-top:10px;font-size:34px">One carpenter, a full day, your whole list.</h2>
+    <p class="price">$650 <span style="font-size:17px;font-weight:500;color:var(--muted)">plus materials, 8 hours</span></p>
+    <p>Doors, trim, drywall patches, railings, shelves and small repairs, all in one visit. Send us your list and your town and we'll tell you if it fits in a day.</p>
+    <div class="ctas"><a class="btn primary" href="sms:+17167770661?&body=Hi%20Blitz%2C%20I%27m%20interested%20in%20a%20winter%20handyman%20day.%20My%20town%3A%20%20My%20list%3A">Text us your list</a></div>
+  </div>
+  <div class="ballpark" style="margin-top:24px">
+    <div>
+      <h3 style="font-size:22px">Not sure if it's a DIY fix?</h3>
+      <p>Snap a photo with Fix or Call and see what it is, the DIY cost and what a pro would charge. 3 free scans.</p>
+    </div>
+    <a class="btn primary" href="https://atlasgroupholdings.github.io/fixorcall/">Try Fix or Call free</a>
+  </div>
 </div></section>
 
 <section id="how"><div class="wrap">
