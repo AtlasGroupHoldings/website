@@ -129,7 +129,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='qf')f
     <p class="lead">If the frame under your deck is still solid, you may not need a whole new deck. Blitz Home Services pulls the old boards, checks every joist and post, and lays new pressure-treated or composite decking. You get a written quote before any work starts.</p>
     <div class="ctas">
       <a class="btn primary" href="#quote">Get a free quote</a>
-      <a class="btn" href="sms:+17167770661">Text (716) 777-0661</a>
+      <a class="btn" href="sms:+17167770661?&body=Hi%20Blitz%2C%20saw%20the%20deck%20resurfacing%20page.%20">Text (716) 777-0661</a>
     </div>
   </div>
   <aside class="hero-card" aria-label="What we do">
@@ -180,7 +180,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='qf')f
   <div style="flex:1 1 340px">
     <h2>Get a free quote</h2>
     <p style="margin:16px 0 0;color:var(--muted)">Tell us your town and what you need. Photos help us price it faster.</p>
-    <p style="margin:28px 0 0;font-size:17px;line-height:2">Text us: <a href="sms:+17167770661" style="font-weight:700">(716) 777-0661</a><br>Texting is the fastest way to reach us</p>
+    <p style="margin:28px 0 0;font-size:17px;line-height:2">Text us: <a href="sms:+17167770661?&body=Hi%20Blitz%2C%20saw%20the%20deck%20resurfacing%20page.%20" style="font-weight:700">(716) 777-0661</a><br>Texting is the fastest way to reach us</p>
     <p style="margin:20px 0 0;color:#A8A8A8;font-size:15px">See our work on <a href="https://www.facebook.com/profile.php?id=61592922827773" style="color:var(--orange);font-weight:600">Facebook</a>.</p>
   </div>
   <form id="qf" novalidate>
@@ -204,7 +204,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='qf')f
 document.getElementById('qf').addEventListener('submit',function(e){
   e.preventDefault();
   function v(id){return document.getElementById(id).value.trim()}
-  var lines=['Hi Blitz Home Services, I would like a quote.','Name: '+v('q-name'),'Phone: '+v('q-phone')];
+  var lines=['Hi Blitz Home Services, I would like a quote. (deck resurfacing page)','Name: '+v('q-name'),'Phone: '+v('q-phone')];
   if(v('q-town'))lines.push('Town: '+v('q-town'));
   lines.push('Project: '+v('q-job'));
   if(v('q-notes'))lines.push('Details: '+v('q-notes'));
