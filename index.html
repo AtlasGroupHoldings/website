@@ -279,6 +279,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='qf')f
     <label>Project<select id="q-job"><option>Stairs / steps</option><option>Deck</option><option>Porch</option><option>Railings</option><option>Interior work</option><option>Something else</option></select></label>
     <label class="full">What do you need done?<textarea id="q-notes" rows="4"></textarea></label>
     <button class="btn primary full" type="submit">Text my request to Blitz</button>
+    <button class="btn full" type="button" id="q-email" style="margin-top:8px;background:transparent;color:inherit;cursor:pointer;font-family:inherit">On a computer? Send it to our office instead</button>
     <p class="note full" id="q-status" role="status">This opens a text to our office with your details filled in. Add 2 or 3 photos and send.</p>
   </form>
 </div></section>
@@ -300,6 +301,19 @@ document.getElementById('qf').addEventListener('submit',function(e){
   lines.push('Photos coming next.');
   location.href='sms:+17167770661?&body='+encodeURIComponent(lines.join('\n'));
   document.getElementById('q-status').textContent='If your messages app did not open, text these details and a few photos to (716) 777-0661.';
+});
+
+document.getElementById('q-email').addEventListener('click',function(){
+  function v(id){return document.getElementById(id).value.trim()}
+  var st=document.getElementById('q-status'),btn=this;
+  if(!v('q-name')||!v('q-phone')){st.textContent='Please add your name and phone number first so we can reach you.';return}
+  btn.disabled=true;btn.textContent='Sending...';
+  var data={_subject:'Website quote request - Blitz Home Services',Name:v('q-name'),Phone:v('q-phone'),Town:v('q-town'),Project:v('q-job'),Details:v('q-notes'),Page:location.pathname};
+  fetch('https://formsubmit.co/ajax/nicholas@atlasgroupholdingsllc.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+  .then(function(r){return r.json()}).then(function(j){
+    if(j&&(j.success===true||j.success==='true')){st.textContent='Got it. We will text or call you back at the number you gave. Photos help: text them to (716) 777-0661.';btn.textContent='Sent'}
+    else{throw 0}
+  }).catch(function(){btn.disabled=false;btn.textContent='On a computer? Send it to our office instead';st.textContent='That did not go through. Please text your details to (716) 777-0661.'});
 });
 </script>
 </body>
